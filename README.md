@@ -4,6 +4,12 @@ Labs, solutions and demos from the talk, to run at your own pace.
 
 **Hub:** [linktr.ee/devfest_pakistan](https://linktr.ee/devfest_pakistan)
 
+## Mission Control in one minute
+
+https://github.com/user-attachments/assets/58a79770-ddd2-405b-9d8f-df2fbfc2488b
+
+I approve an unsafe change, and the checks still block it: the rules are in code, so neither the agent nor my approval can override them. Recorded with Gemini 3.8 Live; the app now uses Gemini 4 Live. [Run it yourself](./mission-control/README.md).
+
 ## Setup (~15 min)
 
 ### 1. Get a Google AI Studio API key
